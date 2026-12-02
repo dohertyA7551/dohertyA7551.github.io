@@ -3,6 +3,7 @@ title: "Alanna Doherty"
 subtitle: "Data Analyst · Multi-omics · Precision Medicine"
 image: images/graduation.jpg
 about:
+  id: about-hero
   template: trestles
   image-width: 16em
   image-shape: rounded
@@ -21,6 +22,7 @@ about:
       href: mailto:dohertyalanna92@gmail.com
 ---
 
+::: {#about-hero}
 Data analyst who thrives in high-performance team environments and enjoys managing technical and operational challenges. Particularly interested in immunology, the microbiome, and how computational approaches can advance personalised treatment.
 
 Looking for a role that will allow me to combine my technical expertise with my passion for building strong interpersonal relationships and my ability to break complex data into easily communicable concepts.
@@ -31,20 +33,15 @@ Looking for a role that will allow me to combine my technical expertise with my 
 <div><strong>Hussey Medal</strong>Highest GPA in Microbiology, UCD</div>
 <div><strong>R · Python · Docker</strong>Core analysis toolkit</div>
 :::
+:::
 
 ## Education
 
-::: {.block .has-img}
-::: {.block-body}
+::: {.block}
 ### MSc Technologies and Analytics in Precision Medicine
 [RCSI · First in Class · Sept 2025 – Aug 2026]{.meta}
 
 Relevant modules: AI & Machine Learning in the Healthcare Setting; Advanced Data Analytics; Computational Biology; Applications of Precision Medicine; Human Genetics & Genomics.
-:::
-
-::: {.block-img}
-![](images/graduation-selfie.jpg){fig-alt="MSc graduation at RCSI" style="object-position: center 85%;"}
-:::
 :::
 
 ::: {.block}
