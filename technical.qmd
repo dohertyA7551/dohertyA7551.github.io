@@ -1,0 +1,194 @@
+---
+title: "Technical Experience"
+---
+
+<!-- ===================================================== -->
+::: {.block}
+### Multi-omic Integration
+
+[Spatial proteomics]{.tag} [Transcriptomics]{.tag} [CellDIVE]{.tag} [PROGENy]{.tag}
+
+Large-scale integration of spatial proteomics (CellDIVE multiplexed imaging) and bulk transcriptomics for prognostic biomarker discovery in colorectal cancer, using random survival forest variable importance ranking and pathway-level clustering (PROGENy metaclusters).
+
+::: {.evidence}
+Where I've used it
+
+- **Data Analyst, UCD Conway Institute** (Nov 2026 – present): Multi-omic analysis of *Pseudomonas aeruginosa* variants investigating the adaptive response to hypoxia.
+- **Integrative Spatial Omics in Colorectal Cancer**, Prof. Jochen Prehn, RCSI (Apr – Aug 2026): Integrated spatial proteomics, signal transduction pathway analysis and machine learning to predict chemotherapy response in colorectal cancer.
+:::
+:::
+
+<!-- ===================================================== -->
+::: {.block}
+### Statistical Analysis of Clinical Data in R
+
+[R]{.tag} [limma]{.tag} [Bioconductor]{.tag} [Survival analysis]{.tag} [Lasso]{.tag}
+
+::: {.evidence}
+Where I've used it
+
+- Proteomic analysis of immune checkpoint markers
+- Differential expression pathway analysis (limma, Bioconductor)
+- Regression analysis in predictive diabetes modelling
+- Lasso for variable selection
+- Survival analysis of breast cancer patients by treatment
+- Agreement metrics
+- Power analysis
+:::
+:::
+
+<!-- ===================================================== -->
+::: {.block}
+### Machine Learning & Deep Learning
+
+[PyTorch]{.tag} [Random survival forests]{.tag} [Video classification]{.tag} [CVAT]{.tag}
+
+::: {.evidence}
+Where I've used it
+
+- **Equine colic early-warning system**: Built a PyTorch-based behaviour classifier using video clips as model input. Annotated bounding boxes, key events and posture transitions in CVAT to build the training data.
+- **Integrative Spatial Omics in Colorectal Cancer**: Applied random survival forest variable importance ranking and pathway-level clustering for prognostic biomarker discovery.
+- **Professional Certificate in Artificial Intelligence in Medicine**, Cambridge Centre for Innovation and Development.
+:::
+:::
+
+<!-- ===================================================== -->
+::: {.block}
+### Python
+
+[Python]{.tag} [OOP]{.tag} [PyTorch]{.tag}
+
+::: {.evidence}
+Where I've used it
+
+- **Electronic health record framework**: Developed using object-oriented programming.
+- **Equine colic early-warning system**: PyTorch-based behaviour classifier.
+:::
+:::
+
+<!-- ===================================================== -->
+::: {.block}
+### Genetics & Genomics
+
+[PLINK]{.tag} [GATK]{.tag} [BLAST]{.tag} [IGV]{.tag} [Ensembl]{.tag} [UCSC]{.tag}
+
+Familiar with SNP genotyping, GWAS, population genetics, linkage, parentage analysis, variant calling and STR markers, and tools including PLINK, GATK, BLAST, IGV, Ensembl and UCSC.
+
+::: {.evidence}
+Where I've used it
+
+- **MSc Technologies and Analytics in Precision Medicine**, RCSI: Human Genetics & Genomics module.
+:::
+:::
+
+<!-- ===================================================== -->
+::: {.block}
+### Data Visualisation & Business Intelligence
+
+[Power BI]{.tag}
+
+::: {.evidence}
+Where I've used it
+
+- **Power BI for Beginners**, Simplilearn SkillUp (Microsoft course), completed Dec 2026.
+:::
+:::
+
+<!-- ===================================================== -->
+::: {.block}
+### SQL
+
+[SQL]{.tag}
+
+::: {.evidence}
+Where I've used it
+
+- **SQL course** (in progress)
+:::
+:::
+
+<!-- ===================================================== -->
+::: {.block}
+### Containerisation
+
+[Docker]{.tag}
+
+Docker: building and running containers.
+
+::: {.evidence}
+Where I've used it
+
+- **Multi-omics work**: Used across all my multi-omic analyses, including the *P. aeruginosa* hypoxia work at the UCD Conway Institute and the colorectal cancer spatial omics project at RCSI.
+:::
+:::
+
+<!-- ===================================================== -->
+::: {.block}
+### Version Control
+
+[Git]{.tag} [GitHub]{.tag} [GitHub Actions]{.tag}
+
+Git/GitHub for pipeline and analysis code management.
+
+::: {.evidence}
+Where I've used it
+
+- **This website**: Built with Quarto and deployed automatically from GitHub.
+:::
+:::
+
+<!-- ===================================================== -->
+::: {.block}
+### Linux & Shell
+
+[Bash]{.tag} [Remote workstations]{.tag} [RNA-seq]{.tag}
+
+::: {.evidence}
+Where I've used it
+
+- **Genomic data analysis**: Used Linux and the shell to facilitate genomic data analysis, including RNA-seq workflows on a remote Linux workstation.
+:::
+:::
+
+<!-- ===================================================== -->
+::: {.block}
+### App Development
+
+[HTML]{.tag} [JavaScript]{.tag} [Firebase]{.tag} [Progressive web app]{.tag}
+
+::: {.evidence}
+Where I've used it
+
+- **"The List"**: A shared grocery list progressive web app used day to day by my household. Built in HTML and JavaScript, with Firebase Realtime Database for live syncing between devices, and deployed on Firebase Hosting.
+:::
+:::
+
+<!-- ===================================================== -->
+::: {.block .has-img}
+::: {.block-body}
+### Microbiology Laboratory Techniques
+
+[Aseptic technique]{.tag} [Colony PCR]{.tag} [Phenotypic assays]{.tag}
+
+Aseptic technique; microbial culturing and plating; agar preparation; colony morphology analysis; phenotypic assays; DNA extraction and colony PCR; enzyme assays; membrane transport assays; spectrophotometry.
+
+::: {.evidence}
+Where I've used it
+
+- **Adaptation of Bacteria in Cystic Fibrosis Patients**, Prof. Siobhan McClean, UCD (Sept – Dec 2024): Studied the adaptation of *Burkholderia cenocepacia* during chronic infection in cystic fibrosis patients. Investigated and typed previously undefined colony variants.
+:::
+:::
+
+::: {.block-img}
+![](images/colony-variant.jpg){fig-alt="Burkholderia cenocepacia colony variant"}
+:::
+:::
+
+<!-- ===================================================== -->
+::: {.block}
+### Licences
+
+[HGV]{.tag}
+
+Full HGV Licence: qualified to drive rigid HGV up to 36 tonnes.
+:::

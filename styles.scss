@@ -1,0 +1,106 @@
+/*-- scss:defaults --*/
+$primary: #1f5f74;
+$navbar-bg: #ffffff;
+$navbar-fg: #1f3a44;
+$navbar-hl: #1f5f74;
+$link-color: #1f5f74;
+$body-color: #26323a;
+$headings-color: #16323d;
+$font-family-sans-serif: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+/*-- scss:rules --*/
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+.navbar { border-bottom: 1px solid #e6ecef; }
+.navbar-brand { font-weight: 700; letter-spacing: 0.2px; }
+
+h2 { border-bottom: none; margin-top: 2.2rem; font-weight: 700; }
+
+/* ---------- Content blocks (skills and roles) ---------- */
+.block {
+  border: 1px solid #e3eaee;
+  border-left: 4px solid #1f5f74;
+  border-radius: 10px;
+  background: #fbfdfe;
+  padding: 1.3rem 1.5rem;
+  margin: 0 0 1.5rem 0;
+}
+.block h3 { margin-top: 0; margin-bottom: 0.3rem; font-size: 1.25rem; font-weight: 700; }
+.block .meta { display: block; color: #5b6b73; font-size: 0.95rem; margin-bottom: 0.7rem; }
+
+/* block with a photo on the right */
+.block.has-img {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(140px, 34%, 240px);
+  gap: 1.4rem;
+  align-items: start;
+}
+.block.has-img > .block-img img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.block.has-img > .block-img p { margin: 0; }
+@media (max-width: 760px) {
+  .block.has-img { grid-template-columns: 1fr; }
+  .block.has-img > .block-img { order: -1; }
+}
+
+/* projects listed as evidence inside a skill block */
+.evidence {
+  margin-top: 0.9rem;
+  padding-top: 0.7rem;
+  border-top: 1px dashed #d4e2e7;
+}
+.evidence > p:first-child {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #5b6b73;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+}
+.evidence ul { margin-bottom: 0; padding-left: 1.1rem; }
+.evidence li { margin-bottom: 0.35rem; }
+
+.tag {
+  display: inline-block;
+  font-size: 0.78rem;
+  background: #e8f1f4;
+  color: #1f5f74;
+  border-radius: 999px;
+  padding: 0.12rem 0.6rem;
+  margin: 0 0.25rem 0.3rem 0;
+}
+
+/* ---------- Placeholder text: delete the .todo wrapper once filled ---------- */
+.todo {
+  border: 2px dashed #e0a43a;
+  background: #fff8ec;
+  color: #8a5a00;
+  border-radius: 6px;
+  padding: 0.5rem 0.8rem;
+  margin: 0.4rem 0;
+  font-size: 0.93rem;
+}
+.todo p { margin: 0; }
+div.todo > p:first-child::before { content: "✏️ "; }
+
+/* ---------- Home page ---------- */
+.highlights {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 0.8rem;
+  margin: 1.2rem 0;
+}
+.highlights div { background: #f1f7f9; border-radius: 8px; padding: 0.8rem 1rem; font-size: 0.92rem; }
+.highlights strong { display: block; color: #1f5f74; font-size: 1.05rem; }
+span.todo {
+  display: inline;
+  padding: 0.05rem 0.35rem;
+  margin: 0;
+  border-width: 1px;
+  font-size: 0.9rem;
+}
+span.todo::before { content: ""; }

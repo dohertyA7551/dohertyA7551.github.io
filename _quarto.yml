@@ -1,0 +1,43 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Alanna Doherty"
+  description: "Data analyst working in multi-omics, precision medicine and machine learning."
+  site-url: "https://dohertya7551.github.io"
+  favicon: images/favicon.png
+  open-graph: true
+  page-navigation: false
+  navbar:
+    background: light
+    left:
+      - href: index.qmd
+        text: About
+      - href: technical.qmd
+        text: Technical Experience
+      - href: teamwork.qmd
+        text: Teamwork & Leadership
+    right:
+      - text: "CV"
+        href: files/Alanna_Doherty_CV.pdf
+        icon: file-earmark-pdf
+      - icon: github
+        href: https://github.com/dohertyA7551
+        aria-label: GitHub
+      - icon: linkedin
+        href: https://www.linkedin.com/in/alanna-doherty8
+        aria-label: LinkedIn
+      - icon: envelope
+        href: mailto:dohertyalanna92@gmail.com
+        aria-label: Email
+  page-footer:
+    center: "© 2026 Alanna Doherty"
+
+format:
+  html:
+    theme:
+      light: [flatly, styles.scss]
+    toc: false
+    smooth-scroll: true
+    link-external-newwindow: true

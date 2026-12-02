@@ -1,0 +1,103 @@
+---
+title: "Teamwork & Leadership"
+---
+
+<!-- ===================================================== -->
+::: {.block .has-img}
+::: {.block-body}
+### President, UCD Equestrian Club
+[University College Dublin · Sept 2025 – May 2026]{.meta}
+
+[Leadership]{.tag} [Strategy]{.tag} [Sponsorship]{.tag} [Mentoring]{.tag}
+
+- Led club operations and represented UCD at national intervarsity competitions.
+- Oversaw strategic planning, sponsorship, safety, and member engagement.
+- Mentored and supported committee officers to maintain continuity and excellence.
+:::
+
+::: {.block-img}
+![](images/awards-night.jpg){fig-alt="UCD Equestrian Club awards night"}
+:::
+:::
+
+<!-- ===================================================== -->
+::: {.block .has-img}
+::: {.block-body}
+### Director of Competitions, Irish University Riding Club Association
+[Ireland · Sept 2025 – Jul 2026]{.meta}
+
+[Event management]{.tag} [Stakeholder liaison]{.tag} [Logistics]{.tag}
+
+- Coordinated national-level intervarsity events across affiliated universities.
+- Managed scheduling, communications, and logistics with host clubs.
+- Liaised with judges, sponsors, and college representatives to uphold standards.
+:::
+
+::: {.block-img}
+![](images/team-ireland.jpg){fig-alt="Riders representing Ireland"}
+:::
+:::
+
+<!-- ===================================================== -->
+::: {.block}
+### Treasurer, UCD Equestrian Club
+[University College Dublin · Sept 2023 – May 2024]{.meta}
+
+[Budgeting]{.tag} [Grant proposals]{.tag}
+
+- Compiled financial data for annual grant proposals and budget planning.
+- Oversaw budgeting, refunds, and subsidies to promote accessibility.
+:::
+
+<!-- ===================================================== -->
+::: {.block}
+### Lessons Coordinator, UCD Equestrian Club
+[University College Dublin · Sept 2022 – May 2023]{.meta}
+
+[Event planning]{.tag} [Process design]{.tag}
+
+- Organised the first post-COVID varsity event (logistics, sponsorship, prizes, judges).
+- Established a reusable event framework adopted by other colleges.
+:::
+
+<!-- ===================================================== -->
+::: {.block .has-img}
+::: {.block-body}
+### Yard Manager, Pacific Coast Vaulting
+[USA · Jun – Aug 2025; Sept – Oct 2026]{.meta}
+
+[Operations]{.tag} [Client relationships]{.tag} [Teaching]{.tag}
+
+- Taught riding lessons and trained horses.
+- Managed yard logistics.
+- Maintained strong client relationships.
+:::
+
+::: {.block-img}
+![](images/pacific-coast-vaulting.jpg){fig-alt="Horses at Pacific Coast Vaulting"}
+:::
+:::
+
+<!-- ===================================================== -->
+::: {.block .has-img}
+::: {.block-body}
+### Assistant & Apprentice to an Olympic Event Rider, Reitschule Jung
+[Germany · Jul 2020 – Jul 2021; summers 2022 and 2023]{.meta}
+
+[High-performance teams]{.tag} [Multicultural]{.tag} [Workflow]{.tag}
+
+- Maintained high operational standards in a multicultural, high-performance team.
+- Strengthened communication across languages; streamlined daily workflows.
+:::
+
+::: {.block-img}
+![](images/competition-board.jpg){fig-alt="Competition scheduling board"}
+:::
+:::
+
+<!-- ===================================================== -->
+::: {.block}
+### Languages
+
+[English (native)]{.tag} [Spanish (B1)]{.tag} [German (A1)]{.tag}
+:::
